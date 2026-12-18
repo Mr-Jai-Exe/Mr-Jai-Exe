@@ -1,21 +1,21 @@
-### Hi, I'm Mr.Jai 👋
+### Mr-Jai-Exe
 
-BS Computer Science focused on **desktop utilities, full-stack web/mobile apps, workflow automation, and applied systems**.
+Building desktop utilities, automation workflows, and full-stack tools.
 
-- 💻 Building tools, scripts, and self-hosted automation pipelines
-- 🛠️ Working across JavaScript/Electron, Flutter, PHP/MySQL, Python, and Docker
-- ⚡ Usually optimizing repetitive workflows before doing them a second time
+**Stack**
+`JavaScript` · `Electron` · `Python` · `Flutter` · `PHP` · `MySQL` · `Supabase` · `Docker` · `FFmpeg`
 
-### 🛠️ Toolkit
-`JavaScript` `Electron` `Python` `Flutter` `PHP` `MySQL` `Supabase` `Docker` `Git` `FFmpeg`
-
-### 🚀 Featured Projects
+**Projects**
 - **[DDSReel](https://github.com/Mr-Jai-Exe/DDSReel)** — Desktop app to preview, sequence, rotate, and export `.dds` image sequences to MP4 or GIF via FFmpeg.
+- **[MD-File-Converter](https://github.com/Mr-Jai-Exe/MD-File-Converter)** — Tool for converting Markdown (`.md`) files into DOCX, HTML, PDF, and other document formats.
+
+**Contributions**
 - **[SFIMS](https://github.com/Abuan-JN/SFIMS)** — Supply and Facility Inventory Management System with role-based dashboards and barcode workflows.
 
-### 🔭 Currently Exploring
-- Self-hosted automation & AI agent integrations
-- Applied systems & verification architectures
+**Focus**
+- Practical developer & media utilities
+- Self-hosted automation pipelines and AI integrations
+
 <!---
 Mr-Jai-Exe/Mr-Jai-Exe is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
