@@ -8,6 +8,7 @@ Building desktop utilities, automation workflows, and full-stack tools.
 **Projects**
 - **[DDSReel](https://github.com/Mr-Jai-Exe/DDSReel)** — Desktop app to preview, sequence, rotate, and export `.dds` image sequences to MP4 or GIF via FFmpeg.
 - **[MD-File-Converter](https://github.com/Mr-Jai-Exe/MD-File-Converter)** — Tool for converting Markdown (`.md`) files into DOCX, HTML, PDF, and other document formats.
+- [Mines-Predictor](https://github.com/Mr-Jai-Exe/Mines-Predictor) — Interactive 5x5 grid simulation demonstrating pattern recognition and mine prediction algorithms.
 
 **Contributions**
 - **[SFIMS](https://github.com/Abuan-JN/SFIMS)** — Supply and Facility Inventory Management System with role-based dashboards and barcode workflows.
